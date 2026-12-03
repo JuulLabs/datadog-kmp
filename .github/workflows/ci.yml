@@ -9,7 +9,7 @@ on:
 
 jobs:
   dd-sdk-ios-version:
-    name: Datadog library version
+    name: Library versions
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v7
