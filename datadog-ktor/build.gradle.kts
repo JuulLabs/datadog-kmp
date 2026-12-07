@@ -14,7 +14,6 @@ kotlin {
     js().browser()
     jvm()
     macosArm64()
-    macosX64()
     wasmJs().browser()
 
     sourceSets {
