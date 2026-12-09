@@ -4,6 +4,10 @@ plugins {
     alias(libs.plugins.compose)
 }
 
+kotlin {
+    jvmToolchain(libs.versions.jvm.toolchain.get().toInt())
+}
+
 android {
     compileSdk {
         version = release(libs.versions.android.compile.major.get().toInt()) {
