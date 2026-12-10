@@ -21,8 +21,7 @@ jobs:
           xcode-version: latest-stable
       - uses: actions/setup-java@v6
         with:
-          distribution: temurin
-          java-version: 17
+          java-version-file: .sdkmanrc
       - uses: gradle/actions/setup-gradle@v6
 
       - name: local.properties
